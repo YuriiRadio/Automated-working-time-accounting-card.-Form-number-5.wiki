@@ -29,3 +29,5 @@ _**Алгоритм роботи з табелем:**_
 ![](https://github.com/YuriiRadio/Automated-working-time-accounting-card.-Form-number-5/blob/master/tabel5.png)
 
 - друкуємо в два етапи: спочатку сторінку ДрукКоди, перевертаємо сторінку і друкуємо ДрукТабель :)
+
+[Завантажити](https://github.com/YuriiRadio/Automated-working-time-accounting-card.-Form-number-5/raw/master/Tabel-Blank-Form%E2%84%965-ukr_16x.xls)
