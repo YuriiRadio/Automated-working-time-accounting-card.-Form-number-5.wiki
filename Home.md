@@ -13,3 +13,19 @@ _**Алгоритм роботи з табелем:**_
 - на сторінці Дані вносимо вхідну інформацію про працівників, відпрацьовані години необхідно вносити через ":" (двокрапку, наприклад - 7:15), тип робочих годин вибираємо з випадаючого списку;
 
 ![](https://github.com/YuriiRadio/Automated-working-time-accounting-card.-Form-number-5/blob/master/tabel1.png)
+
+![](https://github.com/YuriiRadio/Automated-working-time-accounting-card.-Form-number-5/blob/master/tabel2.png)
+
+- вводимо місяць за який складається табель;
+
+![](https://github.com/YuriiRadio/Automated-working-time-accounting-card.-Form-number-5/blob/master/tabel3.png)
+
+- вводимо звітний період, дату заповнення, тих хто буде підписувати документ;
+
+![](https://github.com/YuriiRadio/Automated-working-time-accounting-card.-Form-number-5/blob/master/tabel4.png)
+
+- на сторінці ДрукТабель - отримуємо готовий до друку табель... - радуємось :)
+
+![](https://github.com/YuriiRadio/Automated-working-time-accounting-card.-Form-number-5/blob/master/tabel5.png)
+
+- друкуємо в два етапи: спочатку сторінку ДрукКоди, перевертаємо сторінку і друкуємо ДрукТабель :)
